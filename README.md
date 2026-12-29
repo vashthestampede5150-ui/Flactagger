@@ -60,3 +60,6 @@ other. You can then click a cover on one side and watch flactagger write it and 
     python flacaudit.py "D:/Music"
 
 Opens a searchable page of all problem files, including skipped and changed albums. It never edits music.
+
+## P.S.
+Guys, please don't blame me for using AI, I'm just a 17 year old preparing for entrance exams, I don't even know how to code TT
