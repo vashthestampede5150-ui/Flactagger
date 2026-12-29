@@ -38,8 +38,14 @@ lyrics. Lyrics in `.lrc` and `.ttml` files next to a song count.
 pasting, dropping or uploading an image. It is written straight away, at any size or shape. You can go through
 missing covers one by one, or paste a list of albums or songs and search those.
 
+While a cover is being written, a banner and the tab title show the progress and then the result.
+
 **Lyrics.** Searches lrc.red first, then LRCLIB, Musixmatch, NetEase, QQ Music and Kugou. Line-by-line lyrics
 are used only for songs that have none. Results are written when you press the write button.
+
+**SYNCEDLYRICS cleanup.** "Find redundant SYNCEDLYRICS tags" lists songs whose LYRICS tag is word-by-word but whose
+SYNCEDLYRICS tag is not. Untick any you want to keep, then remove the rest. Writing word-by-word lyrics also removes
+such a tag. Both can be undone, and the cleanup does not take albums off the audit.
 
 **What leaves the audit.**
 
