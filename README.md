@@ -1,6 +1,6 @@
 # flactagger
 
-Audit a FLAC library, pick album covers by hand and find word-by-word lyrics, from a page in your browser.
+Audit a FLAC library, pick high-res album covers and add word-by-word lyrics, from a page in your browser. A fully vibe coded project.
 
 ## What is in here
 
